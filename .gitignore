@@ -1,0 +1,29 @@
+# Virtual environment
+myenv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Training outputs
+results/
+results-ner/
+
+# Logs
+*.log
+
+bert-sentiment-model/
+bert-ner-model/
